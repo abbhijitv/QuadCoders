@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+}
+
+button:focus-visible,
+input:focus-visible,
+label:focus-within {
+  outline: 3px solid #67e8f9;
+  outline-offset: 3px;
+}
+
+.access-high-contrast {
+  background: #000 !important;
+  color: #fff !important;
+}
+
+.access-high-contrast [class*="bg-slate-950"],
+.access-high-contrast [class*="bg-slate-900"],
+.access-high-contrast [class*="bg-slate-800"] {
+  background-color: #000 !important;
+}
+
+.access-high-contrast [class*="text-slate-500"],
+.access-high-contrast [class*="text-slate-400"],
+.access-high-contrast [class*="text-slate-300"] {
+  color: #f8fafc !important;
+}
+
+.access-high-contrast [class*="border-slate-800"],
+.access-high-contrast [class*="border-slate-700"] {
+  border-color: #fff !important;
+}
+
+.access-high-contrast button,
+.access-high-contrast input,
+.access-high-contrast [role="button"] {
+  border-color: #fff !important;
+}
+
+.access-colorblind [class*="bg-cyan-500"],
+.access-colorblind [class*="bg-emerald-400"],
+.access-colorblind [class*="bg-amber-300"] {
+  background-color: #0072b2 !important;
+  color: #fff !important;
+}
+
+.access-colorblind [class*="text-cyan-"],
+.access-colorblind [class*="text-emerald-"] {
+  color: #56b4e9 !important;
+}
+
+.access-colorblind [class*="text-amber-"],
+.access-colorblind [class*="text-red-"] {
+  color: #f0e442 !important;
+}
+
+.access-colorblind [class*="border-cyan-"],
+.access-colorblind [class*="border-emerald-"],
+.access-colorblind [class*="border-amber-"],
+.access-colorblind [class*="border-red-"] {
+  border-color: #56b4e9 !important;
+}
